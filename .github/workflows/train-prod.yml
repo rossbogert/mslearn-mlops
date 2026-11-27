@@ -41,9 +41,9 @@ jobs:
             exit 1
           fi
 
-          WS_NAME=$(az ml workspace list --resource-group "$RG_NAME" --query "[?starts_with(name,'mlw-ai300-l')].name | [0]" -o tsv)
+          WS_NAME=$(az ml workspace list --resource-group "$RG_NAME" --query "[?starts_with(name,'mlw-ai300-uks')].name | [0]" -o tsv)
           if [ -z "$WS_NAME" ]; then
-            echo "No workspace starting with mlw-ai300-l found in $RG_NAME." >&2
+            echo "No workspace starting with mlw-ai300-uks found in $RG_NAME." >&2
             exit 1
           fi
 
